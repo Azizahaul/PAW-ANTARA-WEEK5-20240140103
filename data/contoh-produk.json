@@ -1,0 +1,70 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Essence Mascara Lash Princess",
+      "brand": "Essence",
+      "category": "beauty",
+      "price": 9.99,
+      "discountPercentage": 7.17,
+      "rating": 4.94,
+      "stock": 5,
+      "thumbnail": "https://cdn.dummyjson.com/products/images/beauty/Essence%20Mascara%20Lash%20Princess/thumbnail.png"
+    },
+    {
+      "id": 2,
+      "title": "Eyeshadow Palette with Mirror",
+      "brand": "Glamour Beauty",
+      "category": "beauty",
+      "price": 19.99,
+      "discountPercentage": 5.5,
+      "rating": 3.28,
+      "stock": 44,
+      "thumbnail": "https://cdn.dummyjson.com/products/images/beauty/Eyeshadow%20Palette%20with%20Mirror/thumbnail.png"
+    },
+    {
+      "id": 3,
+      "title": "Powder Canister",
+      "brand": "Velvet Touch",
+      "category": "beauty",
+      "price": 14.99,
+      "discountPercentage": 18.19,
+      "rating": 4.64,
+      "stock": 59,
+      "thumbnail": "https://cdn.dummyjson.com/products/images/beauty/Powder%20Canister/thumbnail.png"
+    },
+    {
+      "id": 4,
+      "title": "Freckle Powder Palette",
+      "brand": "Chic Cosmetics",
+      "category": "beauty",
+      "price": 8.99,
+      "discountPercentage": 7.44,
+      "rating": 4.61,
+      "stock": 34,
+      "thumbnail": "https://cdn.dummyjson.com/products/images/beauty/Freckle%20Powder%20Palette/thumbnail.png"
+    },
+    {
+      "id": 5,
+      "title": "Eyeshadow Kit with Brushes",
+      "brand": "Nail Couture",
+      "category": "beauty",
+      "price": 19.99,
+      "discountPercentage": 19.99,
+      "rating": 3.71,
+      "stock": 30,
+      "thumbnail": "https://cdn.dummyjson.com/products/images/beauty/Eyeshadow%20Kit%20with%20Brushes/thumbnail.png"
+    },
+    {
+      "id": 6,
+      "title": "Rouge Powder Blush",
+      "brand": "Velvet Touch",
+      "category": "beauty",
+      "price": 5.99,
+      "discountPercentage": 15.34,
+      "rating": 4.35,
+      "stock": 55,
+      "thumbnail": "https://cdn.dummyjson.com/products/images/beauty/Rouge%20Powder%20Blush/thumbnail.png"
+    }
+  ]
+}
